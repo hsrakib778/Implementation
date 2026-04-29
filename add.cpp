@@ -6,7 +6,7 @@ int sum(int a,int b){
     return add;
 }
 int main(){
-    int a,b;
+    int a,b;// it works fine 
     cin>>a>>b;
     int result = sum(a,b);
     cout<<result;
